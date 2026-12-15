@@ -1,52 +1,61 @@
-<!DOCTYPE html>
-<html lang="en">
-
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <link rel="stylesheet" href="/assets/css/bootstrap.min.css">
-    <link rel="stylesheet" href="/assets/css/font-awesome.css">
-    <link rel="stylesheet" href="/assets/css/templatemo-hexashop.css">
-    <link rel="stylesheet" href="/assets/css/owl-carousel.css">
-    <link rel="stylesheet" href="/assets/css/lightbox.css">
-</head>
-
-<body>
-    <h2><?= htmlspecialchars($categorie['nom'] ?? 'Produits') ?></h2>
-
-    <?php if (!empty($produits)) { ?>
-        <?php foreach ($produits as $p) { ?>
-            <div class="item">
-                <img src="/assets/images/<?= htmlspecialchars($p['photo']) ?>" width="150">
-                <h3><?= htmlspecialchars($p['nom']) ?></h3>
-                <p>
-                    <?php for ($i = 1; $i <= 5; $i++) { ?>
-                        <?= $i <= $p['note'] ? '★' : '☆' ?>
-                    <?php } ?>
-                </p>
-                <p><?= htmlspecialchars($p['prix']) ?> €</p>
+<div class="page-heading" id="top">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-12">
+                <div class="inner-content">
+                    <h2><?= htmlspecialchars($categorie['nom'] ?? 'Produits') ?></h2>
+                    <span>Découvrez tous nos produits.</span>
+                </div>
             </div>
-        <?php } ?>
-    <?php } else { ?>
-        <p>Aucun produit trouvé.</p>
-    <?php } ?>
+        </div>
+    </div>
+</div>
 
-    <script src="/assets/js/jquery-2.1.0.min.js"></script>
-    <script src="/assets/js/popper.js"></script>
-    <script src="/assets/js/bootstrap.min.js"></script>
-    <script src="/assets/js/owl-carousel.js"></script>
-    <script src="/assets/js/accordions.js"></script>
-    <script src="/assets/js/datepicker.js"></script>
-    <script src="/assets/js/scrollreveal.min.js"></script>
-    <script src="/assets/js/waypoints.min.js"></script>
-    <script src="/assets/js/jquery.counterup.min.js"></script>
-    <script src="/assets/js/imgfix.min.js"></script>
-    <script src="/assets/js/slick.js"></script>
-    <script src="/assets/js/lightbox.js"></script>
-    <script src="/assets/js/isotope.js"></script>
-    <script src="/assets/js/quantity.js"></script>
-    <script src="/assets/js/custom.js"></script>
-</body>
-
-</html>
+<section class="section" id="products">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-12">
+                <div class="section-heading">
+                    <h2><?= htmlspecialchars($categorie['nom'] ?? 'Produits') ?> - Latest</h2>
+                    <span>Découvrez toute la sélection de cette catégorie.</span>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="container">
+        <div class="row">
+            <?php if (!empty($produits)): ?>
+                <?php foreach ($produits as $p): ?>
+                    <div class="col-lg-4">
+                        <div class="item">
+                            <div class="thumb">
+                                <div class="hover-content">
+                                    <ul>
+                                        <li><a href="#"><i class="fa fa-eye"></i></a></li>
+                                        <li><a href="#"><i class="fa fa-star"></i></a></li>
+                                        <li><a href="#"><i class="fa fa-shopping-cart"></i></a></li>
+                                    </ul>
+                                </div>
+                                <img src="/assets/images/<?= htmlspecialchars($p['photo']) ?>"
+                                     alt="<?= htmlspecialchars($p['nom']) ?>">
+                            </div>
+                            <div class="down-content">
+                                <h4><?= htmlspecialchars($p['nom']) ?></h4>
+                                <span><?= number_format((float) $p['prix'], 2, '.', ' ') ?> €</span>
+                                <ul class="stars">
+                                    <?php for ($i = 1; $i <= (int) $p['note']; $i++): ?>
+                                        <li><i class="fa fa-star"></i></li>
+                                    <?php endfor; ?>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                <?php endforeach; ?>
+            <?php else: ?>
+                <div class="col-lg-12">
+                    <p>Aucun produit trouvé.</p>
+                </div>
+            <?php endif; ?>
+        </div>
+    </div>
+</section>
