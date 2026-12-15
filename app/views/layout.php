@@ -2,6 +2,11 @@
 <html lang="fr">
 
 <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <link href="https://fonts.googleapis.com/css?family=Poppins:100,200,300,400,500,600,700,800,900&display=swap" rel="stylesheet">
+    <title>Hexashop - <?= htmlspecialchars($titre) ?></title>
+
     <link rel="stylesheet" href="/assets/css/bootstrap.min.css">
     <link rel="stylesheet" href="/assets/css/font-awesome.css">
     <link rel="stylesheet" href="/assets/css/templatemo-hexashop.css">
@@ -27,7 +32,6 @@
     <script src="/assets/js/slick.js"></script>
     <script src="/assets/js/lightbox.js"></script>
     <script src="/assets/js/isotope.js"></script>
-    <script src="/assets/js/quantity.js"></script>
     <script src="/assets/js/custom.js"></script>
 </body>
 
