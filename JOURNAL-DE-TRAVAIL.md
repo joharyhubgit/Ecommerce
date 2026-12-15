@@ -35,8 +35,8 @@ Une ligne par étape du sujet. Le statut prend l'une des valeurs : `à faire`, `
 
 | Étape | Tâche                                                             | Responsable principal | Aide apportée par | Statut  | Commits (hash courts) |
 | ----- | ----------------------------------------------------------------- | --------------------- | ----------------- | ------- | --------------------- |
-| 0     | Installation FlightPHP, layout, header, footer, chemins `/assets` | ETU004816             | ETU004743         | terminé | arborescence crée     |
-| 1     | Table `categorie`, menu issu de la base                           |                       |                   |         |                       |
+| 0     | Installation FlightPHP, layout, header, footer, chemins `/assets` | ETU004743             | ETU004816         | terminé | arborescence crée     |
+| 1     | Table `categorie`, menu issu de la base                           | ETU004816             | ETU004743         | terminé | table et pages crée   |
 | 2     | Table `produit`, liste des produits d'une catégorie               |                       |                   |         |                       |
 | 3     | Fiche produit                                                     |                       |                   |         |                       |
 | 4     | Backoffice : ajout et liste                                       |                       |                   |         |                       |
